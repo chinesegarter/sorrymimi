@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorry Mimi! 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page 1: Introduction -->
+    <div id="page1" class="page active">
+        <div class="container">
+            <h1 class="main-text">HI MADII!</h1>
+            <button class="btn btn-next" onclick="goToPage(2)">ano naman?</button>
+        </div>
+    </div>
+
+    <!-- Page 2: Question -->
+    <div id="page2" class="page">
+        <div class="container">
+            <h1 class="main-text">akig ka?</h1>
+            <div class="button-group">
+                <button class="btn btn-negative" onclick="goToPage(3)">ti ano kung gasunggod ko?</button>
+                <button class="btn btn-positive" onclick="goToPage(4)">way tana ko ga sunggod ahh huhu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 3: Sorry Page (with GIF space) -->
+    <div id="page3" class="page">
+        <div class="container">
+            <div class="gif-container">
+                <!-- Replace the placeholder with your GIF URL -->
+                <img id="gifImage" src="" alt="Sorry gif" class="sorry-gif">
+                <p class="gif-placeholder"></p>
+            </div>
+            <h1 class="sorry-text">Sorry mimi 😔</h1>
+            <button class="btn btn-letter" onclick="goToPage(4)">read our letter</button>
+        </div>
+    </div>
+
+    <!-- Page 4: Letter Page -->
+    <div id="page4" class="page">
+        <div class="container">
+            <div class="letter-box">
+                <div class="letter-content" id="letterContent">
+                    <p>Hello, Maedam,</p>
+                    <p>We are sorry talaga for getting your hopes up, and for the inconvenience we've caused. Alanganin gd sa oras namon ang plano and many of us are having troubles, time and financially wise. Sorry gid because your efforts have gone to waste.</p>
+                    <p>Sorry mimi pero alanganin gd abi ang iban sa aton esp. kay ang venue is layo and di magsugot ang parents sang iban pero kung ang purpose man lang sang trip nga ni is mag hangout, tambay, nomi, and reminisce abt sa memories, pwede man medj lapit lapit lang ta para ma cater ang iban huhu.</p>
+                    <p>Anyways we are very very sorry for all the trouble we've caused especially sa stress, time consumption, and effort nga ginaexert mo hoping matuloy ang dagat na plan. At dahil dyan meron kang limang pitik with soft moves.</p>
+                    <div class="letter-signature">
+                        <p>lovelots,<br>gcka.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="btn btn-positive" onclick="goToPage(5)">Small suprise</button>
+        </div>
+    </div>
+
+    <!-- Page 5: Commemorative Video Page -->
+    <div id="page5" class="page">
+        <div class="container">
+            <div class="video-caption">
+                <p id="videoCaption">Our Memories Together</p>
+            </div>
+            <div class="video-box-full">
+                <div id="videoContainer" class="video-placeholder">
+                    <p>Insert your commemative video here</p>
+                </div>
+            </div>
+            <button class="btn btn-back" onclick="goToPage(4)">← go back</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

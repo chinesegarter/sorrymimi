@@ -1,0 +1,363 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #FFB6D9 0%, #FFC0CB 50%, #FFD1DC 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+.page {
+    display: none;
+    width: 100%;
+    max-width: 600px;
+    animation: fadeIn 0.5s ease-in;
+}
+
+.page.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 30px;
+    padding: 60px 40px;
+    box-shadow: 0 15px 50px rgba(255, 105, 180, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    border: 3px solid #FFB6D9;
+}
+
+.main-text {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #FF69B4;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.1);
+}
+
+.sorry-text {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #FF1493;
+    margin-top: 30px;
+    text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.1);
+}
+
+.btn {
+    background: #FFB6D9;
+    color: white;
+    border: none;
+    padding: 15px 15px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+    margin-top: 20px;
+    min-width: 60px;
+    min-height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn:hover {
+    background: #FF69B4;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.4);
+}
+
+.btn:active {
+    transform: translateY(-1px);
+}
+
+.btn-next {
+    background: #FFB6D9;
+    width: 200px;
+    display: block;
+    margin: 30px auto 0;
+}
+
+.btn-negative {
+    background: #FF6B9D;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.btn-negative:hover {
+    background: #FF3366;
+}
+
+.btn-positive {
+    background: #FFB6D9;
+    width: 100%;
+}
+
+.btn-positive:hover {
+    background: #FF69B4;
+}
+
+.btn-back {
+    background: #FFAFC9;
+    margin-top: 30px;
+    width: auto;
+    padding: 10px 20px;
+    font-size: 1rem;
+}
+
+.btn-back:hover {
+    background: #FF8FC7;
+}
+
+.btn-letter {
+    background: #FFB6D9;
+    text-transform: capitalize;
+}
+
+.button-group {
+    margin-top: 40px;
+}
+
+.gif-container {
+    margin-bottom: 30px;
+    position: relative;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sorry-gif {
+    max-width: 300px;
+    max-height: 300px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(255, 105, 180, 0.2);
+}
+
+.gif-placeholder {
+    font-size: 0.9rem;
+    color: #999;
+    font-style: italic;
+}
+
+.letter-box {
+    background: linear-gradient(135deg, #FFE4F5 0%, #FFF0F7 100%);
+    border: 2px dashed #FFB6D9;
+    border-radius: 20px;
+    padding: 40px;
+    margin: 20px 0;
+    min-height: 300px;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.letter-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+    word-wrap: break-word;
+}
+
+.letter-content p {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.letter-signature {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #FFB6D9;
+    text-align: right;
+    font-style: italic;
+    font-weight: bold;
+    color: #FF69B4;
+}
+
+.video-caption {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.video-caption p {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #FF69B4;
+    letter-spacing: 1px;
+}
+
+.video-box-full {
+    background: linear-gradient(135deg, #FFE4F5 0%, #FFF0F7 100%);
+    border: 1px solid #FFB6D9;
+    border-radius: 20px;
+    padding: 30px;
+    min-height: 400px;
+    max-height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .page {
+        min-height: 100vh;
+    }
+
+    .container {
+        padding: 40px 25px;
+        border-radius: 20px;
+        width: 95%;
+    }
+
+    .main-text {
+        font-size: 2.5rem;
+        margin-bottom: 30px;
+    }
+
+    .sorry-text {
+        font-size: 2rem;
+    }
+
+    .btn {
+        min-width: 55px;
+        min-height: 55px;
+        padding: 12px 12px;
+        font-size: 0.95rem;
+        margin-top: 15px;
+    }
+
+    .btn-next {
+        width: 180px;
+    }
+
+    .button-group {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn-negative,
+    .btn-positive {
+        width: 100%;
+        min-height: 50px;
+    }
+
+    .letter-box {
+        padding: 20px;
+        min-height: 250px;
+        max-height: 400px;
+    }
+
+    .letter-content {
+        font-size: 1rem;
+    }
+
+    .gif-container {
+        min-height: 180px;
+    }
+
+    .sorry-gif {
+        max-width: 250px;
+        max-height: 250px;
+    }
+
+    .video-box-full {
+        min-height: 300px;
+        max-height: 400px;
+    }
+
+    .video-caption p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+        margin: 10px;
+    }
+
+    .main-text {
+        font-size: 2rem;
+        margin-bottom: 25px;
+    }
+
+    .sorry-text {
+        font-size: 1.7rem;
+    }
+
+    .btn {
+        min-width: 50px;
+        min-height: 50px;
+        font-size: 0.9rem;
+    }
+
+    .btn-next {
+        width: 150px;
+    }
+
+    .button-group {
+        margin-top: 25px;
+    }
+
+    .letter-box {
+        padding: 15px;
+        min-height: 200px;
+    }
+
+    .letter-content {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .gif-container {
+        min-height: 150px;
+    }
+
+    .sorry-gif {
+        max-width: 200px;
+        max-height: 200px;
+    }
+
+    .btn-back {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+
+    .video-box-full {
+        min-height: 250px;
+        max-height: 300px;
+    }
+
+    .video-caption p {
+        font-size: 1rem;
+    }
+}
